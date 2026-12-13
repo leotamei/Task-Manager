@@ -1,5 +1,5 @@
-# Import functions from the task_utils module
-from task_utils import (
+# Import functions from task_manager.task_utils package
+from task_manager.task_utils import (
     add_task,
     calculate_progress,
     mark_task_as_complete,
